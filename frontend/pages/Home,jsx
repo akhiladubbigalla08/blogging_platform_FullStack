@@ -10,12 +10,17 @@ useEffect(()=>{
 },[]);
 
 const fetchBlogs = async()=>{
+
  const res = await API.get("/blogs");
+
  setBlogs(res.data);
+
 };
 
 return(
+
 <div>
+
 <h1>Blogs</h1>
 
 {blogs.map(blog=>(
@@ -26,6 +31,7 @@ return(
 ))}
 
 </div>
+
 );
 
 }
